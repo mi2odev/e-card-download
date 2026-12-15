@@ -16,6 +16,11 @@
 <img src="screenshots/2-wager.png" width="31%" alt="Setting the wager" />&nbsp;
 <img src="screenshots/3-hand.png" width="31%" alt="Choosing a card" />
 
+<br /><br />
+
+<a href="https://mi2odev.github.io/e-card-download/videos/e-card-ad.mp4"><img src="videos/e-card-ad.jpg" width="240" alt="E-Card ad" /></a><br />
+<sub>▶ <a href="https://mi2odev.github.io/e-card-download/videos/e-card-ad.mp4">Watch the 43-second ad</a></sub>
+
 </div>
 
 ---
